@@ -26,6 +26,6 @@ I enjoy experimenting, exchanging ideas, and bringing curious people together. I
 
 ---
 
-🌐 Explore my playground · 📬 Say hello
+🌐 [My Playground](https://jasonlim.dev/) · 📬 [Say hello](mailto:jasonlim761@gmail.com)
 
-Always building. Always learning. Occasionally sleeping.
+*Always building. Always learning. Occasionally sleeping.*
